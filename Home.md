@@ -6,7 +6,7 @@
 6. Models
 7. Conclusion
 
-# Introduction
+# 1. Introduction
 
 ![Baseball](https://media.istockphoto.com/id/1190211599/vector/baseball-game-flat-banner-vector-template.jpg?s=612x612&w=0&k=20&c=7HdDIMrU34GievWhJqCZC_z0vEyIf0Q1XupVs4ZwBqI=)
 
