@@ -1,16 +1,16 @@
-1. [Introduction](#introduction)
-2. [Dataset](#dataset)
-3. [Terminology Used](#terminology-used)
-4. [Features](#features)
-5. [Feature Engineering](#feature-engineering)
-6. [Models](#models)
-7. [Conclusion](#conclusion)
+1. Introduction
+2. Dataset
+3. Terminology Used
+4. Features
+5. Feature Engineering
+6. Models
+7. Conclusion
 
 # Introduction
 
 ![Baseball](https://media.istockphoto.com/id/1190211599/vector/baseball-game-flat-banner-vector-template.jpg?s=612x612&w=0&k=20&c=7HdDIMrU34GievWhJqCZC_z0vEyIf0Q1XupVs4ZwBqI=)
 
-### <a href="https://en.wikipedia.org/wiki/Baseball#History" target="_blank">Baseball</a>
+<a href="https://en.wikipedia.org/wiki/Baseball#History" target="_blank">Baseball</a>
 
 The main objective of this project is to predict whether HomeTeam wins for a baseball game.
 This would provide insight and analysis to fans, bettors, and analysts. By using statistical models and historical
