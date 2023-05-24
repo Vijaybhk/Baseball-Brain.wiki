@@ -1,5 +1,3 @@
-# Home
-
 1. [Introduction](#introduction)
 2. [Dataset](#dataset)
 3. [Terminology Used](#terminology-used)
